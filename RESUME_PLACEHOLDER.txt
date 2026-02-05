@@ -1,0 +1,16 @@
+PLACEHOLDER FOR RESUME.PDF
+
+To complete your portfolio setup:
+
+1. Create your professional resume as a PDF file
+2. Name it "resume.pdf" 
+3. Place it in the root portfolio directory (same level as index.html)
+
+The download button in the hero section will automatically link to this file.
+
+Recommended resume format:
+- Professional PDF format
+- 1-2 pages maximum
+- Include contact information, skills, experience, and education
+- Use a clean, readable font
+- Ensure it matches your portfolio's professional style

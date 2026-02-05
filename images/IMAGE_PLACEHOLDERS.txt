@@ -1,0 +1,39 @@
+IMAGE PLACEHOLDERS NEEDED
+
+To complete your portfolio, add these images to the /images/ folder:
+
+1. PROFILE.JPG
+   - Your professional headshot
+   - Recommended size: 400x400px (square format)
+   - High quality, well-lit photo
+   - Professional attire recommended
+
+2. PROJECT1.JPG
+   - Screenshot of your first project
+   - Recommended size: 600x400px (landscape)
+   - Show the main interface/homepage
+   - High resolution for clarity
+
+3. PROJECT2.JPG  
+   - Screenshot of your second project
+   - Recommended size: 600x400px (landscape)
+   - Highlight key features
+   - Clean, professional appearance
+
+4. PROJECT3.JPG
+   - Screenshot of your third project  
+   - Recommended size: 600x400px (landscape)
+   - Show functionality in action
+   - Good visual representation
+
+IMAGE TIPS:
+- Use JPG format for photos, PNG for screenshots with transparency
+- Optimize file sizes (aim for under 500KB each)
+- Ensure images are clear and professional
+- Consider using placeholder services like https://picsum.photos/ for temporary images
+- All images should reflect the quality and professionalism of your work
+
+TEMPORARY PLACEHOLDER IMAGES:
+If you need temporary images while building, you can use:
+- Profile: https://picsum.photos/400/400
+- Projects: https://picsum.photos/600/400
